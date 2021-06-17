@@ -11,7 +11,7 @@ Every model in the scene must have a diffuse and specular map, and optionally ca
 ## Light sources and shadows
 ### Shadow acne
 Demonstrating the artifact that comes from using shadow mapping in order to generate shadows. The shadow acne is removed by using a bias value.
-TODO: images
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/shadow%20acne.png)
 
 ### Rough shadow edges
 Other effect is the rough edges of the shadows, which is smoothed out using PCF (percentage-closer filtering).
@@ -36,7 +36,8 @@ Spot lights can project textures, while they also cast shadows. The sampled proj
 
 ## Deferred rendering
 Scene with 33 point lights, rendered with deferred rendering. The 1st rendering pass (geometry pass) produces the G-buffer using multiple render targets (MRT), and the 2nd rendering pass (lighting pass) uses the textures from the G-buffer to execute the lighting calculations.
-
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/deferred%20rendering%20gBuffer.jpg)
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/deferred%20rendering%20scene.png)
 
 ## Skybox
 Visualization of a large sky is implemented with skyboxes.
