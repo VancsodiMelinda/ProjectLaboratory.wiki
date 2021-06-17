@@ -19,14 +19,16 @@ Other effect is the rough edges of the shadows, which is smoothed out using PCF 
 
 ### Directional light
 Scene with directional light and its casted shadows. The shadow map uses orthogonal projection in order to simulate parallel light rays coming from a very distant light source (eg. the sun).
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/directional%20light%20scene%20with%20shadow%20map.png)
 
 ### Point light
 Scene with point light and its casted shadows. The shadow map is rendered from all 6 directions of the light source, and uses perspective projection to simulate light rays originating from 1 point. The light source uses attenuation to modulate the lightness with the distance from the light source.
-TODO: images
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/point%20light%20scene.png)
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/point%20light%20shadow%20maps.png)
 
 ### Spot light
 Scene with spot light and its shadow. The shadow map can user either orthogonal or perspective projection.
-TODO: images
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/spot%20light%20scene.png)
 
 ### Projective texture mapping
 Spot lights can project textures, while they also cast shadows. The sampled projected texture can be weighted in a way, that the original textures of the objects are still visible.
