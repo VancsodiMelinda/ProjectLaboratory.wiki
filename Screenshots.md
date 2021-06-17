@@ -1,10 +1,12 @@
 # Screenshots from the engine
+Here I collected a few screenshots from the graphics engine. I also give very brief descriptions on how the scene of the image was rendered.
 ## Low-poly scene made and shown in Blender.
+A low-poly scene modeled, uv-unwraped and textured in Blender. This scene was made to showcase in the egnine and serve as a test model to load in.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/room%20scene%20in%20blender.PNG)
 
 ## Texturing, normal mapping
-Every model in the scene must have a diffuse and specular map, and optinally can have a normal map. The effect of normal mapping can be pretty visible when the scene contains light sources.
-![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/normal%20mapping%20demo.png)
+Every model in the scene must have a diffuse and specular map, and optionally can have a normal map. The tangent and bitangent vectors are generated after the model file has been loaded. The effect of normal mapping can be pretty visible when the scene contains light sources.
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/normal%20mapping.png)
 
 ## Light sources and shadows
 ### Shadow acne
@@ -13,12 +15,10 @@ TODO: images
 
 ### Rough shadow edges
 Other effect is the rough edges of the shadows, which is smoothed out using PCF (percentage-closer filtering).
-TODO: image
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/pcf%20demo.png)
 
 ### Directional light
 Scene with directional light and its casted shadows. The shadow map uses orthogonal projection in order to simulate parallel light rays coming from a very distant light source (eg. the sun).
-![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/directional%20light%20scene.png) | 
-![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/directional%20light%20shadow%20map.png)
 
 ### Point light
 Scene with point light and its casted shadows. The shadow map is rendered from all 6 directions of the light source, and uses perspective projection to simulate light rays originating from 1 point. The light source uses attenuation to modulate the lightness with the distance from the light source.
@@ -30,7 +30,7 @@ TODO: images
 
 ### Projective texture mapping
 Spot lights can project textures, while they also cast shadows. The sampled projected texture can be weighted in a way, that the original textures of the objects are still visible.
-TODO: image
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/projective%20texture%20mapping.png)
 
 ## Deferred rendering
 Scene with 33 point lights, rendered with deferred rendering. The 1st rendering pass (geometry pass) produces the G-buffer using multiple render targets (MRT), and the 2nd rendering pass (lighting pass) uses the textures from the G-buffer to execute the lighting calculations.
@@ -42,7 +42,7 @@ Visualization of a large sky is implemented with skyboxes.
 
 ## Refraction, reflection
 Objects can reflect and refract the sky by sampling from the skybox texture.
-
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/skybox%20reflections.png)
 
 ## Visualization techniques
 ### Depth buffer
@@ -53,7 +53,7 @@ Objects can reflect and refract the sky by sampling from the skybox texture.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/outlining.png)
 
 ### Post-processing
-Post-processing takes place in two rendering pass. The first pass renders the scene into a texture, and in the second pass this image can be altered in any way.
+Post-processing takes place in two rendering passes. The first pass renders the scene into a texture, and in the second pass this image can be altered in any way.
 #### Scene with no post-processing
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/postproc/normal%201.png)
 
