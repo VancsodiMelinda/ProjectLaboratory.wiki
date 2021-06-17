@@ -10,3 +10,4 @@ The second room contains a "mixed" Rubik's cube, and each side of the cube there
 
 # 3rd room
 The third room contains 3 spot lights pointing at the wall, each of which uses projective texture mapping. These lights can be selected an moved around the main axes. The gola is to change their position in order to get a coherent image from the projected images.
+![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/videos/demo%20room%203%20short.gif)
