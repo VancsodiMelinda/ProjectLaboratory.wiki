@@ -9,20 +9,22 @@ Every model in the scene must have a diffuse and specular map, and optionally ca
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/normal%20mapping.png)
 
 ## Light sources and shadows
+Three types of light sources have been implemented. The lighting calculations are using the Phong model, which is a component based model that uses ambient, diffuse and specular components to calculate the color of a fragment. The shadows casted by the lights and objects are made by shadow mapping, which requires the scene to be rendered from the light's point of view using a light space transformation.
+
 ### Shadow acne
 Demonstrating the artifact that comes from using shadow mapping in order to generate shadows. The shadow acne is removed by using a bias value.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/shadow%20acne.png)
 
 ### Rough shadow edges
-Other effect is the rough edges of the shadows, which is smoothed out using PCF (percentage-closer filtering).
+Other effect is the rough edges of the shadows, which is smoothed out using percentage-closer filtering (PCF).
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/pcf%20demo.png)
 
 ### Directional light
-Scene with directional light and its casted shadows. The shadow map uses orthogonal projection in order to simulate parallel light rays coming from a very distant light source (eg. the sun).
+Scene with directional light and its casted shadows. The shadow map uses orthogonal projection in order to simulate parallel light rays coming from a very distant light source (e.g. the sun).
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/directional%20light%20scene%20with%20shadow%20map.png)
 
 ### Point light
-Scene with point light and its casted shadows. The shadow map is rendered from all 6 directions of the light source, and uses perspective projection to simulate light rays originating from 1 point. The light source uses attenuation to modulate the lightness with the distance from the light source.
+Scene with point light and its casted shadows. The shadow map is rendered from all 6 directions of the light source, and uses perspective projection to simulate light rays originating from one point. The light source uses attenuation to modulate the lightness with the fragment distance from the light source.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/point%20light%20scene.png)
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/point%20light%20shadow%20maps.png)
 
@@ -31,11 +33,11 @@ Scene with spot light and its shadow. The shadow map can use either orthogonal o
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/spot%20light%20scene.png)
 
 ### Projective texture mapping
-Spot lights can project textures, while they also cast shadows. The sampled projected texture can be weighted in a way, that the original textures of the objects are still visible.
+Spot lights can project textures, while they also cast shadows. The sampled projected texture can be weighted in a way that the original textures of the objects are still visible.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/projective%20texture%20mapping.png)
 
 ## Deferred rendering
-Scene with 33 point lights, rendered with deferred rendering. The 1st rendering pass (geometry pass) produces the G-buffer using multiple render targets (MRT), and the 2nd rendering pass (lighting pass) uses the textures from the G-buffer to execute the lighting calculations.
+Scene with 33 point lights, rendered with deferred rendering. The 1st rendering pass (geometry pass) produces the G-buffer using multiple render targets (MRT), and the 2nd rendering pass (lighting pass) uses the textures from the G-buffer to execute the lighting calculations. This is generally a much fater way to compute the expensive lighting calculations than forward rendering, thus making it possible to have much more light sources in the scene.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/deferred%20rendering%20gBuffer.jpg)
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/deferred%20rendering%20scene.png)
 
