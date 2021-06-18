@@ -27,7 +27,7 @@ Scene with point light and its casted shadows. The shadow map is rendered from a
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/point%20light%20shadow%20maps.png)
 
 ### Spot light
-Scene with spot light and its shadow. The shadow map can user either orthogonal or perspective projection.
+Scene with spot light and its shadow. The shadow map can use either orthogonal or perspective projection.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/lights/spot%20light%20scene.png)
 
 ### Projective texture mapping
@@ -43,20 +43,23 @@ Scene with 33 point lights, rendered with deferred rendering. The 1st rendering 
 Visualization of a large sky is implemented with skyboxes.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/skybox%20scene.png)
 
-## Refraction, reflection
-Objects can reflect and refract the sky by sampling from the skybox texture.
+## Reflection, refraction
+Objects can reflect or refract the sky by sampling from the skybox texture.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/skybox%20reflections.png)
 
 ## Visualization techniques
 ### Depth buffer
+The depth values from the depth buffer can be visualized by converting the non-linear depth values to linear values.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/depth%20buffer%201.png)
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/depth%20buffer%202.png)
 
 ### Outlining
+Outlining objects is achieved by using a stencil buffer, and first rendering the object to be outlined in a slightly larger scale, then with normal scale. The difference from the scaling can be colored thus forming an outline around the object.
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/outlining.png)
 
 ### Post-processing
-Post-processing takes place in two rendering passes. The first pass renders the scene into a texture, and in the second pass this image can be altered in any way.
+Post-processing takes place in two rendering passes. The first pass renders the scene into a texture, and in the second pass this image can be altered in any way. Post-processing effects are for example: graycsale, night vision, kernel effects (sharpen, blur, edge detection), pixelation.
+
 #### Scene with no post-processing
 ![](https://github.com/VancsodiMelinda/ProjectLaboratory/blob/master/showcase%20material/screenshots/postproc/normal%201.png)
 
