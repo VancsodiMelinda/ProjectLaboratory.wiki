@@ -1,4 +1,3 @@
-# Screenshots from the engine
 Here I collected a few screenshots from the graphics engine. I also give very brief descriptions on how the scene of the image was rendered.
 ## Low-poly scene made and shown in Blender.
 A low-poly scene modeled, uv-unwraped and textured in Blender. This scene was made to showcase in the egnine and serve as a test model to load in.
